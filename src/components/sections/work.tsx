@@ -68,13 +68,12 @@ function CornerTicks() {
 const MINOR_PROJECTS = [
   {
     num: "02",
-    title: "Campus Compass",
-    sub: "A better way to navigate campus.",
-    desc: "A campus-focused platform bringing interactive locations, routing, and useful campus information together into one connected experience.",
-    stack: ["Python", "Flask", "SQLite", "Folium", "Leaflet"],
+    title: "Neural Network from Scratch",
+    sub: "MNIST digit classification using pure NumPy.",
+    desc: "A fully connected neural network built from scratch in NumPy without TensorFlow or Keras — implementing forward propagation, ReLU/Softmax activations, categorical cross-entropy, backpropagation, and mini-batch gradient descent (90.30% dev accuracy).",
+    stack: ["Python", "NumPy", "Pandas", "uv"],
     links: [
-      { href: "https://campus-compass-1-0tbt.onrender.com", label: "Live" },
-      { href: "https://github.com/stackvector/Campus-Compass", label: "Source" },
+      { href: "https://github.com/lucky08-exe/neural-network-from-scratch", label: "Source" },
     ],
   },
   {
@@ -83,7 +82,7 @@ const MINOR_PROJECTS = [
     sub: "Exploring what shapes a lap time.",
     desc: "ML project using Formula One data — data prep, feature engineering, model training, and model comparison using MAE and RMSE.",
     stack: ["Python", "Pandas", "NumPy", "Scikit-learn"],
-    links: [{ href: "https://github.com/stackvector/Formula-One-Lap-Time-Predictor", label: "Source" }],
+    links: [{ href: "https://github.com/lucky08-exe/Formula-One-Lap-Time-Predictor", label: "Source" }],
   },
 ];
 
@@ -108,15 +107,15 @@ export function Work() {
             </div>
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <ProjectLink
-                href="https://credbase.vercel.app"
+                href="https://ascendr-lakshya.vercel.app"
                 isLive
-                ariaLabel="Visit the credBase live project"
+                ariaLabel="Visit the ascendr live project"
               >
                 Live
               </ProjectLink>
               <ProjectLink
-                href="https://github.com/stackvector/credBase"
-                ariaLabel="View the credBase source code on GitHub"
+                href="https://github.com/lucky08-exe/ascendr"
+                ariaLabel="View the ascendr source code on GitHub"
               >
                 Source
               </ProjectLink>
@@ -125,7 +124,7 @@ export function Work() {
 
           {/* Title */}
           <h3 className="mb-2 text-[28px] font-semibold tracking-[-0.3px] sm:text-[34px]">
-            credBase
+            ascendr
           </h3>
           <p className="mb-4 text-[13.5px] text-muted">
             Build a better professional profile.

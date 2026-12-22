@@ -5,14 +5,14 @@ import { SectionHead } from "@/components/ui/section-head";
 const CHANNELS = [
   {
     name: "GitHub",
-    handle: "github.com/stackvector",
-    href: "https://github.com/stackvector",
+    handle: "github.com/lucky08-exe",
+    href: "https://github.com/lucky08-exe",
     desc: "Source for everything I build, including the projects above.",
   },
   {
     name: "LinkedIn",
-    handle: "linkedin.com/in/lakshya-kumar",
-    href: "https://www.linkedin.com/in/lakshya-kumar-40a9a3415/",
+    handle: "linkedin.com/in/lakshya08kumar",
+    href: "https://www.linkedin.com/in/lakshya08kumar",
     desc: "Best place to reach me about roles and opportunities.",
   },
 ];
@@ -43,7 +43,7 @@ export function Contact() {
 
           <Magnetic range={60} intensity={0.2}>
             <a
-              href="https://www.linkedin.com/in/lakshya-kumar-40a9a3415/"
+              href="https://www.linkedin.com/in/lakshya08kumar"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2.5 border border-accent bg-accent px-6 py-3 font-mono text-[12px] text-bg tracking-widest uppercase transition-opacity hover:opacity-80"

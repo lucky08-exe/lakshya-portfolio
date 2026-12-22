@@ -47,11 +47,6 @@ export function Stack() {
     <section id="stack" className="mb-24 scroll-mt-10">
       <SectionHead num="01" title="What I Work With" />
 
-      <p className="mb-10 max-w-[480px] text-[14px] leading-[1.75] text-muted">
-        A practical toolkit — chosen for what gets things working end to end,
-        not for the sake of a long list.
-      </p>
-
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
         {STACK.map((tool, i) => (
           <Reveal key={tool.name} delay={(i % 3) * 0.05}>

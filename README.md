@@ -17,14 +17,14 @@ Personal developer portfolio built with Next.js 14, TypeScript, and Tailwind CSS
 
 ## 🧭 Featured Projects Showcased
 
-1. **credBase** (`In Development` — Featured)
+1. **ascendr** (`In Development` — Featured)
    - AI-powered platform helping students cut through the confusion of courses, certifications, and career paths.
    - *Stack*: FastAPI, SQLite, Vanilla JS, Render
-   - *Live*: [credbase.vercel.app](https://credbase.vercel.app)
-2. **Campus Compass**
-   - Campus navigation and routing platform combining interactive maps, locations, and campus information.
-   - *Stack*: Python, Flask, SQLite, Folium, Leaflet
-   - *Live*: [campus-compass-1-0tbt.onrender.com](https://campus-compass-1-0tbt.onrender.com)
+   - *Live*: [ascendr-lakshya.vercel.app](https://ascendr-lakshya.vercel.app)
+2. **Neural Network from Scratch**
+   - Fully connected MNIST digit classifier built from scratch in pure NumPy without TensorFlow or Keras.
+   - *Stack*: Python, NumPy, Pandas, uv
+   - *Source*: [github.com/lucky08-exe/neural-network-from-scratch](https://github.com/lucky08-exe/neural-network-from-scratch)
 3. **Formula One Lap Time Predictor**
    - Machine learning project exploring factors that shape lap time through regression and feature engineering.
    - *Stack*: Python, Pandas, NumPy, Scikit-learn

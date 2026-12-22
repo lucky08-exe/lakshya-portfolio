@@ -5,7 +5,7 @@ const APPROACH = [
   {
     num: "01",
     title: "Start with the problem",
-    desc: "Before picking tools, work out what the thing actually needs to do and who it's for. Campus Compass started as a navigation frustration, not a tech stack decision.",
+    desc: "Before picking tools or frameworks, work out what the thing actually needs to do and how it works under the hood. Building a neural network from scratch in NumPy started from wanting to understand backpropagation, not just import a library.",
   },
   {
     num: "02",
@@ -15,7 +15,7 @@ const APPROACH = [
   {
     num: "03",
     title: "Ship for real users",
-    desc: "Real constraints and real feedback change what you build and how you prioritise it. credBase was built to help students navigate credentials and career paths.",
+    desc: "Real constraints and real feedback change what you build and how you prioritise it. ascendr was built to help students navigate credentials and career paths.",
   },
   {
     num: "04",

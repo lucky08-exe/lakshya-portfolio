@@ -19,8 +19,8 @@ const personStructuredData = {
     name: "SRM Institute of Science and Technology",
   },
   sameAs: [
-    "https://github.com/stackvector",
-    "https://www.linkedin.com/in/lakshya-kumar-40a9a3415/",
+    "https://github.com/lucky08-exe",
+    "https://www.linkedin.com/in/lakshya08kumar",
   ],
 };
 

@@ -91,21 +91,21 @@ export function Sidebar() {
       <div className="mt-10 flex flex-col gap-3 md:mt-0">
         <hr className="section-rule mb-1" />
         <a
-          href="https://github.com/stackvector"
+          href="https://github.com/lucky08-exe"
           target="_blank"
           rel="noopener noreferrer"
           className="group flex items-center justify-between font-mono text-[11.5px] text-muted transition-colors hover:text-accent"
         >
-          <span>github.com/stackvector</span>
+          <span>github.com/lucky08-exe</span>
           <span className="opacity-0 transition-opacity group-hover:opacity-100">↗</span>
         </a>
         <a
-          href="https://www.linkedin.com/in/lakshya-kumar-40a9a3415/"
+          href="https://www.linkedin.com/in/lakshya08kumar"
           target="_blank"
           rel="noopener noreferrer"
           className="group flex items-center justify-between font-mono text-[11.5px] text-muted transition-colors hover:text-accent"
         >
-          <span>linkedin.com/in/lakshya-kumar</span>
+          <span>linkedin.com/in/lakshya08kumar</span>
           <span className="opacity-0 transition-opacity group-hover:opacity-100">↗</span>
         </a>
       </div>
