@@ -81,8 +81,7 @@ export function Contact() {
 
       {/* ── Footer ── */}
       <div className="mt-16 flex flex-wrap items-center justify-between gap-4 border-t border-hair pt-8 font-mono text-[11.5px] text-muted">
-        <span>Lakshya Kumar — 2026</span>
-        <span>Built with Next.js. Not a template.</span>
+        <span>Lakshya Kumar — {new Date().getFullYear()}</span>
       </div>
     </section>
   );
