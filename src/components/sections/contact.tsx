@@ -1,3 +1,4 @@
+import { CurrentYear } from "@/components/ui/current-year";
 import { Magnetic } from "@/components/ui/magnetic";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHead } from "@/components/ui/section-head";
@@ -81,7 +82,9 @@ export function Contact() {
 
       {/* ── Footer ── */}
       <div className="mt-16 flex flex-wrap items-center justify-between gap-4 border-t border-hair pt-8 font-mono text-[11.5px] text-muted">
-        <span>Lakshya Kumar — {new Date().getFullYear()}</span>
+        <span>
+          Lakshya Kumar — <CurrentYear fallback={new Date().getFullYear()} />
+        </span>
       </div>
     </section>
   );
